@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tokollo Simbini | Electrical Engineering Portfolio</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#1f2937;
+}
+
+/* HAMBURGER */
+.menu-btn{
+    position:fixed;
+    top:20px;
+    left:25px;
+    font-size:34px;
+    color:#2563eb;
+    cursor:pointer;
+    z-index:1000;
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-300px;
+    width:300px;
+    height:100vh;
+    background:white;
+    box-shadow:5px 0 20px rgba(0,0,0,0.15);
+    transition:0.4s;
+    padding-top:70px;
+    z-index:999;
+}
+
+.sidebar.active{
+    left:0;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    padding:18px 30px;
+    text-decoration:none;
+    color:#111827;
+    font-size:17px;
+}
+
+.sidebar a:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* HOME LAYOUT */
+.home{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:60px;
+    padding:90px 10%;
+}
+
+/* IMAGE */
+.profile img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid #2563eb;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* CONTENT */
+.content{
+    max-width:750px;
+}
+
+/* NAME */
+.content h1{
+    font-size:52px;
+    color:#2563eb;
+}
+
+/* TITLE */
+.content h2{
+    font-size:26px;
+    color:#1e40af;
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+.content p{
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:20px;
+    color:#374151;
+}
+
+/* SECTION BOXES */
+.box{
+    background:#f8fafc;
+    padding:20px;
+    border-left:5px solid #2563eb;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+/* DONATION */
+.donate{
+    margin-top:20px;
+    background:#eff6ff;
+    padding:20px;
+    border-radius:10px;
+}
+
+.donate h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.btn:hover{
+    background:#1e40af;
+}
+
+/* CONTACT */
+.contact{
+    margin-top:20px;
+    font-size:16px;
+}
+
+.contact span{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HAMBURGER -->
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+<h2>Portfolio</h2>
+
+<a href="index.html">Home</a>
+<a href="projects.html">Engineering Projects</a>
+<a href="videos.html">Prototype Videos</a>
+<a href="presentations.html">Presentations</a>
+<a href="qualifications.html">Qualifications</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<!-- HOME -->
+<section class="home">
+
+<!-- IMAGE -->
+<div class="profile">
+    <img src="profile.jpg" alt="Profile Picture">
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<h1>Tokollo Simbini</h1>
+<h2>Electrical Engineering Technologist</h2>
+
+<p>
+I am an Electrical Engineering Technologist passionate about renewable energy,
+embedded systems, and smart energy solutions. I combine electrical engineering
+knowledge with real-world practical experience in solar installations and system design.
+</p>
+
+<div class="box">
+<strong>My Focus:</strong> Embedded Systems, Control Systems, Renewable Energy, IoT Energy Monitoring
+</div>
+
+<div class="box">
+<strong>Project Highlight:</strong> Smart Power Monitoring System using ATMega328P with offline storage and cloud expansion via ESP32.
+</div>
+
+<!-- ABOUT + STORY -->
+<div class="box">
+<strong>My Journey:</strong><br><br>
+I completed my first year in Electrical Engineering but could not continue to my final year
+due to outstanding tuition fees of R36,000. I am currently working towards resolving this
+so I can complete my studies and specialise in Control Systems.
+</div>
+
+<!-- DONATION -->
+<div class="donate">
+<h3>Support My Engineering Studies</h3>
+<p>
+Any support towards my tuition will help me complete my qualification and continue building
+engineering solutions that focus on renewable energy and smart systems.
+</p>
+<br>
+<p><strong>Amount Needed:</strong> R36,000</p>
+<p><strong>Contact for Support:</strong> your-email@example.com</p>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+<p><span>Email:</span> your-email@example.com</p>
+<p><span>Phone:</span> +27 XXX XXX XXXX</p>
+</div>
+
+<a href="projects.html" class="btn">View Engineering Projects</a>
+
+</div>
+
+</section>
+
+<script>
+function toggleMenu(){
+    document.getElementById("sidebar").classList.toggle("active");
+}
+</script>
+
+</body>
+
+</html>
